@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: slack-sdk
-  version: "3.50.0"
+  version: "3.51.0"
 
 recipe:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/slack_sdk-${{ version }}.tar.gz
-  sha256: 249ab3c206d86a78d0e26e40a292852a5088aaf9b74d6b090556366f406bc6e7
+  sha256: 6c63e6e00ef08df3afcf5b64f092a3311d83bd3d64d1bb8f13e4dfe6c515a7b9
 
 build:
   number: 0
